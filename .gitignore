@@ -1,0 +1,20 @@
+# Build artifacts
+*.o
+farm_game
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Save data
+*.dat
+
+# Claude skills (local only)
+.claude/skills/
+
+# Environment
+.env
